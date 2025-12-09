@@ -149,6 +149,7 @@ if conn:
         if order_id:
             st.success(f"Commande ajoutée avec succès !")
 
+
     # --- Historique 10 dernières commandes ---
     st.subheader("10 dernières commandes")
     last_orders = pd.read_sql("""
